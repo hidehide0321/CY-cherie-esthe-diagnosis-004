@@ -3,48 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Esthe Diagnosis</title>
+    <title>ココまちマルシェ｜高根台・高根公団の体験型イベント</title>
+    <meta name="description" content="2026年3月22日(日)開催。高根台・高根公団エリアで開催される体験型イベント「ココまちマルシェ」。子どもが主役の体験と家族の思い出をつくる地域密着マルシェ。">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="opening-page" class="page">
-        <h1>あなたにあったエステコースを見つけましょう</h1>
-        <button id="start-button">カウンセリングスタート</button>
-    </div>
-
-    <div id="question-page" class="page" style="display:none;">
-        <div class="progress-container">
-            <span id="progress-text"></span>
+    <header class="hero">
+        <div class="hero__badge">船橋市高根台・高根公団エリア｜地域密着イベント</div>
+        <p class="hero__date">2026.03.22(日) 10:00-15:00｜入場無料</p>
+        <h1 class="hero__title">一生モノの思い出、今日ここで。</h1>
+        <p class="hero__lead">
+            「子どもが主役」になる体験がぎゅっと集合。<br>
+            高根台公民館・広場で、家族の心に残るマルシェを。
+        </p>
+        <div class="hero__cta">
+            <a class="button" href="#experience">体験コンテンツを見る</a>
+            <a class="button button--ghost" href="#info">基本情報を確認</a>
         </div>
-        <h2 id="question-text"></h2>
-        <div id="answer-options">
-            <!-- Answer options will be dynamically loaded here -->
-        </div>
-        <button id="back-button" style="display:none;">戻る</button>
-    </div>
+        <div class="hero__scroll">▼ スクロールしてワクワクを体感</div>
+    </header>
 
-    <div id="result-page-1" class="page" style="display:none;">
-        <h2>あなたへのおすすめメニュー</h2>
-        <h3 id="recommended-menu-title"></h3>
-        <img id="recommended-menu-image" src="" alt="おすすめメニュー画像" style="max-width:100%; height:auto; margin: 15px auto; display: block;">
-        <p id="recommended-menu-description"></p>
-        <button id="reserve-button">このメニューで申し込む</button>
-        <div class="button-row">
-            <button id="next-to-options-button">おすすめオプション</button>
-            <button id="restart-button">もう一度やり直す</button>
-        </div>
-    </div>
+    <main>
+        <section class="section" id="concept">
+            <h2 class="section__title">ココまちマルシェって？</h2>
+            <p class="section__copy">
+                高根台・高根公団の「街づくり支援チームface」が届ける、<br>
+                “知る・つながる・楽しむ”を体験できる地域密着型マルシェイベント。<br>
+                ただの買い物じゃない、子どもたちが主役になれる1日です。
+            </p>
+            <div class="section__photo">[ここに高根台の街並みと家族の笑顔の写真を挿入]</div>
+        </section>
 
-    
+        <section class="section section--accent" id="experience">
+            <h2 class="section__title">ワクワク体験コンテンツ</h2>
+            <p class="section__copy">「できた！」の瞬間が何度もくる。体験型イベントだから、記憶に残る。</p>
+            <div class="card-grid">
+                <article class="card">
+                    <p class="card__tag">【目玉】</p>
+                    <h3 class="card__title">消防士さん体験</h3>
+                    <p class="card__text">本物の消防士さんがやってくる！消火器の操作体験で勇気を育てよう。</p>
+                    <div class="card__photo">[ここに消防士さんと並ぶ記念写真を挿入]</div>
+                </article>
+                <article class="card">
+                    <p class="card__tag">【大人気】</p>
+                    <h3 class="card__title">落書きカー</h3>
+                    <p class="card__text">普段は絶対できない！本物の車に自由に落書きして、思いきり表現。</p>
+                    <div class="card__photo">[ここに落書きカーの迫力写真を挿入]</div>
+                </article>
+                <article class="card">
+                    <p class="card__tag">【手作り】</p>
+                    <h3 class="card__title">スライム作り</h3>
+                    <p class="card__text">色も触感も自分だけのオリジナル。完成したら大切なおみやげに。</p>
+                    <div class="card__photo">[ここにスライムで遊ぶ子どもの笑顔を挿入]</div>
+                </article>
+                <article class="card">
+                    <p class="card__tag">【成長】</p>
+                    <h3 class="card__title">お仕事体験</h3>
+                    <p class="card__text">「こども店長」や「こども記者」で社会を学び、挑戦する力が育つ。</p>
+                    <div class="card__photo">[ここに子ども店長の真剣な表情を挿入]</div>
+                </article>
+            </div>
+        </section>
 
-    <div id="result-page-3" class="page" style="display:none;">
-        <h2>おすすめオプション</h2>
-        <ul id="recommended-options">
-            <!-- Recommended options will be dynamically loaded here -->
-        </ul>
-        <button id="back-to-result1-from3-button">結果に戻る</button>
-    </div>
+        <section class="section" id="benefit">
+            <h2 class="section__title">家族で感じる3つのベネフィット</h2>
+            <div class="benefit">
+                <div class="benefit__item">
+                    <h3>① 自分で挑戦 → 成功</h3>
+                    <p>小さな達成が、子どもの自信と「やってみたい」を育てる。</p>
+                </div>
+                <div class="benefit__item">
+                    <h3>② 家族の笑い声</h3>
+                    <p>一緒に笑い合う時間が、かけがえのない思い出に。</p>
+                </div>
+                <div class="benefit__item">
+                    <h3>③ 地域とのつながり</h3>
+                    <p>高根台・高根公団の人やお店とつながり、街がもっと身近に。</p>
+                </div>
+            </div>
+        </section>
 
-    <script src="script.js"></script>
+        <section class="section section--safe" id="safety">
+            <h2 class="section__title">安心・安全のポイント</h2>
+            <ul class="safe-list">
+                <li>船橋市後援のイベントで安心。</li>
+                <li>雨天時も安心の高根台公民館内（1F〜4F）での実施あり。</li>
+                <li>ベビーカーや小さなお子さま連れでも回りやすい導線設計。</li>
+            </ul>
+            <div class="section__photo">[ここに公民館内の明るい会場写真を挿入]</div>
+        </section>
+
+        <section class="section" id="info">
+            <h2 class="section__title">イベント基本情報</h2>
+            <div class="info">
+                <div class="info__row">
+                    <span class="info__label">開催日</span>
+                    <span class="info__value">2026年3月22日(日) 10:00〜15:00</span>
+                </div>
+                <div class="info__row">
+                    <span class="info__label">会場</span>
+                    <span class="info__value">高根台公民館・広場</span>
+                </div>
+                <div class="info__row">
+                    <span class="info__label">料金</span>
+                    <span class="info__value">入場無料</span>
+                </div>
+                <div class="info__row">
+                    <span class="info__label">キーワード</span>
+                    <span class="info__value">高根台 / 高根公団 / マルシェ / イベント</span>
+                </div>
+            </div>
+            <div class="cta">
+                <p class="cta__copy">家族の予定に入れておこう！</p>
+                <a class="button" href="#">家族にシェアする</a>
+            </div>
+        </section>
+
+        <section class="section section--cta" id="final">
+            <h2 class="section__title">「今日ここで、家族の物語がはじまる」</h2>
+            <p class="section__copy">
+                高根台・高根公団で、子どもが主役になる体験を。<br>
+                ココまちマルシェで、未来の思い出をつくろう。
+            </p>
+            <div class="section__photo">[ここに家族全員の集合写真を挿入]</div>
+            <a class="button button--wide" href="#info">開催情報をもう一度見る</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>主催：街づくり支援チームface｜知る・つながる・楽しむ</p>
+        <p>ココまちマルシェ 2026</p>
+    </footer>
 </body>
 </html>
